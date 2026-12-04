@@ -770,3 +770,129 @@ h2 {
 .post .figure-caption p {
   margin-bottom: 0;
 }
+
+/* ── INTERACTIVE FIGURE: STEIN'S LEMMA (multi-index post §3.2.1) ── */
+
+.post .stein-widget {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 1.4rem 0 0.4rem;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.post .stein-panel {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+/* Panel (a) reserves 58px more canvas width for its colorbar (see stein_widget.js);
+   equal flex-grow keeps that exact difference, so both plots end up the same size. */
+.post .stein-panel:first-child {
+  flex-basis: 358px;
+}
+
+.post .stein-panel-title {
+  font-size: 0.88em;
+  font-weight: bold;
+  margin: 0 0 0.2rem 38px;
+  line-height: 1.4;
+}
+
+.post .stein-canvas {
+  display: block;
+  width: 100%;
+  touch-action: none;
+}
+
+.post .stein-canvas-drag {
+  cursor: grab;
+}
+
+.post .stein-canvas-drag:active {
+  cursor: grabbing;
+}
+
+.post .stein-canvas:focus-visible {
+  outline: 2px solid #4a6fa5;
+  outline-offset: 2px;
+}
+
+.post .stein-readout {
+  flex-basis: 100%;
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── FIGURE: HERMITE POLYNOMIALS (multi-index post §4.1) ── */
+
+.post .hermite-plots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.25rem 0.75rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+.post .hermite-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.post .hermite-title {
+  font-size: 0.82em;
+  text-align: center;
+  margin: 0 0 0.2rem 30px; /* centre over the plot area, past the y-tick labels */
+  min-height: 2.9em;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.post .hermite-panel > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: auto;
+}
+
+@media (max-width: 620px) {
+  .post .hermite-plots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.75rem;
+  }
+}
+
+/* ── FIGURE: PANELS REPRODUCED FROM PAPERS, SIDE BY SIDE ── */
+/* Each .paper-fig sets flex-grow to its image's aspect ratio so the images share a height. */
+
+.post .paper-figs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1.5rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+.post .paper-fig {
+  flex-basis: 0;
+  min-width: 260px;
+}
+
+.post .paper-fig-title {
+  font-size: 0.85em;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.35;
+  margin: 0 0 0.3rem;
+}
+
+.post .paper-fig img {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
