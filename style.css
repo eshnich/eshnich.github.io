@@ -94,6 +94,14 @@ h2 {
   margin-bottom: 0.5rem;
 }
 
+.research-callout {
+  margin: 0.5rem 0 0.25rem;
+  padding: 0.5rem 0.85rem;
+  background: #e8f4ee;
+  border-left: 3px solid #3a7a52;
+  border-radius: 6px;
+}
+
 /* ── ABOUT ────────────────────────────────────────────── */
 
 .about-header {
@@ -281,7 +289,8 @@ h2 {
 }
 
 #research .topic-tag {
-  font-size: 0.85rem;
+  font-size: 1rem;
+  padding: 0.15rem 0.55rem;
   margin-left: 0;
   margin-bottom: 0.2rem;
 }
@@ -366,6 +375,12 @@ h2 {
 
 .blog-item-title a:hover {
   color: #4a6fa5;
+}
+
+.blog-item-crosspost {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 0.15rem;
 }
 
 .blog-item-meta {

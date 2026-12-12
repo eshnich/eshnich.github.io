@@ -14,7 +14,7 @@
   var topicListBuilt = false;
 
   var TOPICS = [
-    { key: 'rl',   label: 'Representation Learning',    cls: 'topic-rl'   },
+    { key: 'rl',   label: 'Feature Learning',           cls: 'topic-rl'   },
     { key: 'tc',   label: 'Transformer Capabilities',   cls: 'topic-tc'   },
     { key: 'mot',  label: 'Modern Optimization Theory', cls: 'topic-mot'  },
     { key: 'misc', label: 'Misc. Statistics',           cls: 'topic-misc' },
